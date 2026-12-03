@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Bewusst ohne INTERNET: Anrufliste und Kontakte verlassen das Handy nicht. -->
+    <!-- Anrufe starten (TelecomManager.placeCall) -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <!-- Anrufliste und Kontakte: nur lesen, beides freiwillig -->
+    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <!-- Anruf-Mitteilung und Vollbild-Hinweis bei eingehenden Anrufen -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <!-- Bildschirm aus, wenn das Handy beim Telefonieren am Ohr ist -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <application
+        android:name=".LumenPhoneApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LumenPhone">
+
+        <!-- Wählfeld, Anrufliste, Kontakte. Die DIAL-Filter verlangt Android für die Standard-Telefon-App. -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="tel" />
+            </intent-filter>
+        </activity>
+
+        <!-- Anrufbildschirm, auch über der Sperre. Nur Lumen selbst startet ihn. -->
+        <activity
+            android:name=".ui.InCallActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+
+        <!-- Anrufoberfläche der Standard-Telefon-App; nur Android darf sich binden. -->
+        <service
+            android:name=".calls.LumenInCallService"
+            android:exported="true"
+            android:permission="android.permission.BIND_INCALL_SERVICE">
+            <meta-data
+                android:name="android.telecom.IN_CALL_SERVICE_UI"
+                android:value="true" />
+            <intent-filter>
+                <action android:name="android.telecom.InCallService" />
+            </intent-filter>
+        </service>
+
+        <!-- Ablehnen/Auflegen aus der Mitteilung -->
+        <receiver
+            android:name=".calls.CallActionReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

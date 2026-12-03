@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumen Telefon</string>
+
+    <!-- Anruf-Mitteilungen -->
+    <string name="channel_incoming">Eingehende Anrufe</string>
+    <string name="channel_ongoing">Laufender Anruf</string>
+    <string name="call_incoming">Eingehender Anruf</string>
+    <string name="call_ongoing">Anruf läuft</string>
+    <string name="unknown_caller">Unbekannt</string>
+    <string name="answer">Annehmen</string>
+    <string name="decline">Ablehnen</string>
+    <string name="hang_up">Auflegen</string>
+
+    <!-- Oberfläche -->
+    <string name="wordmark">lumen · telefon</string>
+    <string name="tab_dial">Wählen</string>
+    <string name="tab_recents">Anrufe</string>
+    <string name="tab_contacts">Kontakte</string>
+    <string name="call">Anrufen</string>
+    <string name="call_who">%1$s anrufen</string>
+    <string name="paste">Einfügen</string>
+    <string name="delete_digit">Zeichen löschen, lange drücken löscht alles</string>
+    <string name="key_zero_plus">0, lange drücken für Plus</string>
+    <string name="add_to_contacts">Zu Kontakten</string>
+    <string name="to_keypad">Ins Wählfeld</string>
+    <string name="back_to_call">Zum laufenden Anruf</string>
+    <string name="allow">Erlauben</string>
+    <string name="later">Später</string>
+    <string name="close">Schließen</string>
+    <string name="app_settings">App-Einstellungen</string>
+    <string name="open_old_app">Alte Telefon-App öffnen</string>
+    <string name="old_app_failed">Die alte Telefon-App ließ sich nicht öffnen</string>
+    <string name="settings_unavailable">Diese Einstellungsseite gibt es hier nicht</string>
+    <string name="no_contacts_app">Keine Kontakte-App gefunden</string>
+    <string name="default_title">Erst ausprobieren</string>
+    <string name="default_text">Lumen läuft neben deiner bisherigen Telefon-App. Wenn du magst, legst du Lumen als Standard fest. Du kannst in den Android-Einstellungen jederzeit zurückwechseln.</string>
+    <string name="default_set">Als Standard-Telefon-App festlegen</string>
+    <string name="alerts_title">Eingehende Anrufe</string>
+    <string name="alerts_text">Damit Lumen Anrufe gut sichtbar meldet, braucht es Mitteilungen und den Vollbild-Hinweis.</string>
+    <string name="notification_settings">Mitteilungen</string>
+    <string name="full_screen_settings">Vollbild-Hinweis</string>
+    <string name="call_needs_permission_title">Telefonieren erlauben</string>
+    <string name="call_needs_permission">Ohne diese Erlaubnis kann Lumen nicht anrufen. Deine alte Telefon-App geht weiterhin.</string>
+    <string name="call_failed_title">Anruf nicht möglich</string>
+    <string name="call_failed">Lumen konnte den Anruf nicht starten. Versuch es mit deiner alten Telefon-App.</string>
+    <string name="log_access_title">Anrufliste anzeigen</string>
+    <string name="log_access">Lumen liest die Anrufliste nur, und sie bleibt auf deinem Handy.</string>
+    <string name="contacts_access_title">Kontakte anzeigen</string>
+    <string name="contacts_access">Lumen liest deine Kontakte nur, und sie bleiben auf deinem Handy. Bearbeitet wird in Androids Kontakten.</string>
+    <string name="recents_empty">Noch keine Anrufe.</string>
+    <string name="type_incoming">Eingehend</string>
+    <string name="type_outgoing">Ausgehend</string>
+    <string name="type_missed">Verpasst</string>
+    <string name="type_rejected">Abgelehnt</string>
+    <string name="type_blocked">Blockiert</string>
+    <string name="type_other">Anruf</string>
+    <string name="search_contacts">Kontakte suchen</string>
+    <string name="clear_search">Suche leeren</string>
+    <string name="new_contact">Neuer Kontakt</string>
+    <string name="favourites">Favoriten</string>
+    <string name="all_contacts">Alle anderen</string>
+    <string name="contacts_empty">Keine Kontakte mit Telefonnummer.</string>
+    <string name="contacts_none_found">Nichts gefunden.</string>
+    <string name="show_contact">Ansehen</string>
+    <string name="edit_contact">Bearbeiten</string>
+    <string name="call_ended">Anruf beendet</string>
+    <string name="status_dialing">Verbindung wird aufgebaut</string>
+    <string name="status_connected">Verbunden</string>
+    <string name="status_holding">Gehalten</string>
+    <string name="status_account">Womit anrufen?</string>
+    <string name="status_ending">Wird beendet</string>
+    <string name="mute">Stumm</string>
+    <string name="hold">Halten</string>
+    <string name="keypad">Tasten</string>
+    <string name="resume">Fortsetzen</string>
+    <string name="route_earpiece">Hörer</string>
+    <string name="route_speaker">Lautsprecher</string>
+    <string name="route_bluetooth">Bluetooth</string>
+    <string name="route_wired">Headset</string>
+</resources>

@@ -1,0 +1,5 @@
+Lumen Telefon
+Copyright 2026 Lumen
+
+Lizenziert unter der Apache License 2.0 (siehe LICENSE).
+Hinweise zu Fremdbestandteilen: THIRD_PARTY_LICENSES.md
